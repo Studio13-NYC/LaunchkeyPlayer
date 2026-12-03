@@ -1,0 +1,7 @@
+**/bin/
+**/obj/
+publish/
+artifacts/
+packages/
+assets/*.sf2
+run-key-before.json
